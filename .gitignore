@@ -1,0 +1,22 @@
+# Python-filer
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Databaskonfiguration & Lösenord (Viktigt!)
+*.bak
+*.config
+.env
+
+# VS Code-specifikt
+.vscode/
+
+# Systemfiler
+.DS_Store
+Thumbs.db
