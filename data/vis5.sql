@@ -1,0 +1,12 @@
+
+
+SELECT * FROM Production.Product
+SELECT * FROM Sales.SalesOrderDetail
+
+SELECT TOP 10
+    p.Name AS ProductName,
+    SUM(s.LineTotal) AS TotalSales
+FROM Production.Product p
+INNER JOIN Sales.SalesOrderDetail s ON s.ProductID = p.ProductID
+GROUP BY p.Name
+ORDER BY TotalSales DESC
